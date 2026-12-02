@@ -30,7 +30,7 @@ typedef struct {
     volatile uint32_t last_edge_ms;
     volatile bool have_last;
     volatile bool paused;
-    
+
     volatile uint32_t period_history[PERIOD_HISTORY_SIZE];
     volatile uint8_t history_index;
     volatile uint8_t history_count;
